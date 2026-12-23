@@ -93,9 +93,27 @@ Eco Mode можно включить вместе с любым из трёх р
 
 ---
 
+## Полная сборка в репозитории
+
+Полный портативный архив доступен двумя способами:
+
+- **Целым файлом** в [Releases](https://github.com/Gegena1/-Liquid-Glass/releases) — `YandexMusicLiquidGlass-True-Glass-Wobbly-v5-portable.zip` (~362 МБ).
+- **Частями в репозитории** (`distrib/YandexMusicLiquidGlass-v5-portable.zip.part001` … `part005`), так как GitHub ограничивает размер одного файла в Git 100 МБ. Собрать архив:
+
+```powershell
+Get-ChildItem distrib\YandexMusicLiquidGlass-v5-portable.zip.part* | Sort-Object Name |
+  ForEach-Object { Get-Content $_.FullName -AsByteStream -Raw } |
+  Set-Content YandexMusicLiquidGlass-True-Glass-Wobbly-v5-portable.zip -AsByteStream
+```
+
+Каталог `app/` содержит отдельные файлы сборки размером до 100 МБ (DLL, ресурсы, `ffmpeg.exe`, локали и т. д.);
+файлы крупнее 100 МБ (`Яндекс Музыка Liquid Glass.exe`, `resources\app.asar` и его бэкапы) входят в портативный архив.
+
+---
+
 ## Установка
 
-1. Скачайте сборку **YandexMusicLiquidGlass-True-Glass-Wobbly-v5** (установщик `.exe`) из раздела Releases.
+1. Скачайте сборку **YandexMusicLiquidGlass-True-Glass-Wobbly-v5** из раздела Releases и распакуйте архив.
 2. Запустите установщик и дождитесь установки клиента.
 3. Откройте приложение и войдите в аккаунт Яндекс Музыки.
 4. Нажмите **«Меню мода»** в нижней части левого сайдбара.
@@ -140,6 +158,8 @@ Eco Mode можно включить вместе с любым из трёх р
 │   ├── wobbly.png        # Скриншоты 3D-наклона
 │   ├── mod-menu.png      # Панель настроек мода
 │   └── icon.png          # Иконка приложения
+├── app/                  # Файлы полной сборки (<100 МБ)
+├── distrib/              # Полный портативный архив, разделённый на части
 ├── LICENSE               # Eclipse Public License 2.0
 └── README.md
 ```
