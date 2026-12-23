@@ -1,4 +1,5 @@
 node_modules/
+!app/resources/app.asar.unpacked/node_modules/ffmpeg-static/ffmpeg.exe
 dist/
 release/
 *.log
