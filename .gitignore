@@ -1,0 +1,9 @@
+node_modules/
+dist/
+release/
+*.exe
+*.msi
+*.asar
+*.asar.backup
+*.log
+.DS_Store
