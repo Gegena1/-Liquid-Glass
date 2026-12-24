@@ -95,9 +95,10 @@ Eco Mode можно включить вместе с любым из трёх р
 
 ## Полная сборка в репозитории
 
-Полный портативный архив доступен двумя способами:
+Готовый установщик и полный портативный архив доступны в [Releases](https://github.com/Gegena1/-Liquid-Glass/releases/tag/v5.121.2-liquid-glass-wobbly):
 
-- **Целым файлом** в [Releases](https://github.com/Gegena1/-Liquid-Glass/releases) — `YandexMusicLiquidGlass-True-Glass-Wobbly-v5-portable.zip` (~362 МБ).
+- **Установщик одним `.exe`** — `YandexMusicLiquidGlass-True-Glass-Wobbly-v5-Setup.exe` (~362 МБ): распаковывает полную сборку в `%LOCALAPPDATA%` и запускает приложение.
+- **Портативный архив** — `YandexMusicLiquidGlass-True-Glass-Wobbly-v5-portable.zip` (~362 МБ).
 - **Частями в репозитории** (`distrib/YandexMusicLiquidGlass-v5-portable.zip.part001` … `part005`), так как GitHub ограничивает размер одного файла в Git 100 МБ. Собрать архив:
 
 ```powershell
@@ -113,8 +114,8 @@ Get-ChildItem distrib\YandexMusicLiquidGlass-v5-portable.zip.part* | Sort-Object
 
 ## Установка
 
-1. Скачайте сборку **YandexMusicLiquidGlass-True-Glass-Wobbly-v5** из раздела Releases и распакуйте архив.
-2. Запустите установщик и дождитесь установки клиента.
+1. Скачайте `YandexMusicLiquidGlass-True-Glass-Wobbly-v5-Setup.exe` из раздела Releases (или распакуйте портативный архив).
+2. Запустите `.exe` и дождитесь распаковки и запуска клиента.
 3. Откройте приложение и войдите в аккаунт Яндекс Музыки.
 4. Нажмите **«Меню мода»** в нижней части левого сайдбара.
 5. Откройте **«Интерфейс и тема»**, включите **«Собственная тема»** и **«Жидкое стекло»**.
