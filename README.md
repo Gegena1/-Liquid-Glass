@@ -97,6 +97,7 @@ Eco Mode можно включить вместе с любым из трёх р
 
 Готовый установщик и полный портативный архив доступны в [Releases](https://github.com/Gegena1/-Liquid-Glass/releases/tag/v5.121.2-liquid-glass-wobbly):
 
+- **Только exe приложения** — `YandexMusicLiquidGlass-True-Glass-Wobbly-v5.exe` (195 МБ): исходный `Яндекс Музыка Liquid Glass.exe` без папки; для запуска нужны `resources\app.asar` и остальные файлы сборки из портативного архива.
 - **Установщик одним `.exe`** — `YandexMusicLiquidGlass-True-Glass-Wobbly-v5-Setup.exe` (~362 МБ): распаковывает полную сборку в `%LOCALAPPDATA%` и запускает приложение.
 - **Портативный архив** — `YandexMusicLiquidGlass-True-Glass-Wobbly-v5-portable.zip` (~362 МБ).
 - **Частями в репозитории** (`distrib/YandexMusicLiquidGlass-v5-portable.zip.part001` … `part005`), так как GitHub ограничивает размер одного файла в Git 100 МБ. Собрать архив:
