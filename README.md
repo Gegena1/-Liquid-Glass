@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Gegena1/-Liquid-Glass/releases/tag/v5.121.2-liquid-glass-wobbly"><b>Скачать</b></a> ·
+  <a href="https://github.com/Gegena1/-Liquid-Glass/releases/tag/v5.121.2-lyrics-island-wave"><b>Скачать</b></a> ·
   <a href="#-что-нового">Что нового</a> ·
   <a href="#-галерея">Галерея</a> ·
   <a href="#-установка">Установка</a>
@@ -129,9 +129,12 @@ Eco Mode оставляет стекло на панелях, но снижае�
 
 ---
 
-## 📦 Полная сборка
+## 📦 Скачать
 
-Готовый установщик и полный портативный архив доступны в [Releases](https://github.com/Gegena1/-Liquid-Glass/releases/tag/v5.121.2-liquid-glass-wobbly):
+- **Новый релиз (патч):** [v5.121.2-lyrics-island-wave](https://github.com/Gegena1/-Liquid-Glass/releases/tag/v5.121.2-lyrics-island-wave) — pp.asar с текстом без Plus, Dynamic Island, новыми стилями волны и оптимизацией.
+- **База (полная сборка):** [v5.121.2-liquid-glass-wobbly](https://github.com/Gegena1/-Liquid-Glass/releases/tag/v5.121.2-liquid-glass-wobbly) — установщик/портативный архив.
+
+Готовая полная сборка:
 
 - **Только exe приложения** — YandexMusicLiquidGlass-True-Glass-Wobbly-v5.exe (195 МБ): для запуска нужны esources\app.asar и остальные файлы сборки из портативного архива.
 - **Установщик одним .exe** — YandexMusicLiquidGlass-True-Glass-Wobbly-v5-Setup.exe (~362 МБ): распаковывает полную сборку в %LOCALAPPDATA% и запускает приложение.
